@@ -5,7 +5,7 @@ class game:
 
     def __init__(self):
         pygame.init()
-        pygame.display.set_caption('TDAH')
+        pygame.display.set_caption('wow')
         self.display_surface = pygame.display.set_mode((window_width, window_height))
         self.clock = pygame.time.Clock()
         self.running = True
